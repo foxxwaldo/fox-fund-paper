@@ -1,0 +1,9 @@
+{
+  "client_id": "https://foxxwaldo.github.io/fox-fund-paper/client.json",
+  "client_name": "Fox Fund Paper",
+  "client_uri": "https://muse.ai/s/fox-fund-paper-lxk6xheenxsxlxsb/fCDbRqe4IfKMqEV7u0_5epLDGi6qiA24UxzEmFalSlI",
+  "redirect_uris": ["https://agent.meta.ai/api/hatch/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
